@@ -221,7 +221,7 @@
     .manguito:has([data-to="github"]:is(:hover, :focus-visible)) .manguito-bot { background-position-x: 50%; }
     .manguito:has([data-to="linkedin"]:is(:hover, :focus-visible)) .manguito-bot { background-position-x: 100%; }
     @keyframes manguito-hover { to { transform: translateY(-4px); } }
-    @media (max-width: 440px) { .manguito-text { flex-direction: column; align-items: flex-start; } }
+    @media (max-width: 440px) { .manguito { display: inline-grid; grid-template-columns: auto auto; gap: 0 .5em; text-align: inherit; } .manguito-text { display: contents; } .manguito-links { display: block; grid-column: 1 / -1; margin: 0 -11px; } .manguito-links a { display: inline-grid; } }
     @media (prefers-reduced-motion: reduce) { .manguito :is(svg, .manguito-bot, .manguito-name) { transition: none; } .manguito .manguito-bot { transform: none; animation: none !important; } }
     .dev-credit .open-code { padding: 12px 0; color: var(--ink-2); font-weight: 600; white-space: nowrap; } .open-code svg { width: 18px; height: 18px; margin-right: 6px; vertical-align: -4px; }
     footer strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: var(--space-2xs); }
