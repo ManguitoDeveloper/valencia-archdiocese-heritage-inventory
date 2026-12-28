@@ -2,7 +2,7 @@
 // sin inventar detalles (no es un modelo generativo).
 //
 // Uso:   npm run enhance -- <entrada.jpg> [salida.png] [anchoFinal]
-// Ej.:   npm run enhance -- "C:\Users\Daniel\Downloads\foto.jpeg" assets-src/iglesia.png
+// Ej.:   npm run enhance -- foto.jpeg assets-src/iglesia.png
 //
 // Requisitos: ComfyUI abierto (Comfy Desktop o servidor) y el modelo
 // models/upscale_models/RealESRGAN_x4plus.pth. Variable COMFY_URL si no usa 127.0.0.1:8188.
