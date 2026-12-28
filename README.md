@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 767px)" srcset="docs/banner-phone.webp" />
+  <img src="docs/banner.webp" width="100%" alt="Valencia Heritage. Students drop a PDF in a Drive folder. It gets a QR code and it's online in about two minutes." />
+</picture>
+
 # Inventario de Patrimonio Artístico
 
 <p align="center">
